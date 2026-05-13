@@ -1,0 +1,32 @@
+{
+  "name": "ai-workflow-kit",
+  "version": "0.0.0",
+  "description": "A minimal CLI that scaffolds an .ai workflow directory so existing projects become AI-ready.",
+  "type": "module",
+  "bin": {
+    "ai": "dist/index.js",
+    "ai-workflow-kit": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "start": "node dist/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "ai",
+    "workflow",
+    "cli",
+    "scaffold"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.4.0"
+  }
+}
